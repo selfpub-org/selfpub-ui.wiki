@@ -1,4 +1,3 @@
-# Project Versioning
 
 > **We use Semantic Versioning**
 -----
