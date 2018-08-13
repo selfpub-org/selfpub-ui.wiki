@@ -99,7 +99,11 @@ There are a few more advanced features which may or may not be useful
 to you; see [the semantic versioning specification][semver] if
 you’re curious.
 
-The original text of the guide was taken from [guide][origin-guide]
+Links:
+-----
+ - The original text of the guide was taken from [guide][origin-guide]
+ - NPM Vesioning [link][npm-semver]
 
 [semver]: https://semver.org
 [origin-guide]: https://github.com/dbrock/semver-howto
+[npm-semver]: https://docs.npmjs.com/getting-started/semantic-versioning
